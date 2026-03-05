@@ -19,7 +19,7 @@ FORBIDDEN_PATHS=(
 is_allowed_file() {
   local file="$1"
   case "$file" in
-    "README.md"|"CONTRIBUTING.md"|"LICENSE"|".gitignore"|"docs/CONTENT_PIPELINE.md"|"src/data/curriculum.json"|"tools/content-pipeline/requirements.txt"|"tools/content-pipeline/scripts/validate_mermaid.py"|"tools/content-pipeline/scripts/fix_broken_diagrams.py"|"tools/content-pipeline/scripts/fix_all_broken_diagrams.py"|"scripts/check-public-boundary.sh"|"scripts/validate_curriculum_json.py"|".github/workflows/curriculum-ci.yml")
+    "README.md"|"CONTRIBUTING.md"|"LICENSE"|".gitignore"|"docs/CONTENT_PIPELINE.md"|"src/data/curriculum.json"|"tools/content-pipeline/requirements.txt"|"tools/content-pipeline/scripts/validate_mermaid.py"|"tools/content-pipeline/scripts/fix_broken_diagrams.py"|"tools/content-pipeline/scripts/fix_all_broken_diagrams.py"|"scripts/check-public-boundary.sh"|"scripts/validate_curriculum_json.py"|".github/workflows/curriculum-ci.yml"|".github/pull_request_template.md")
       return 0
       ;;
     *)
